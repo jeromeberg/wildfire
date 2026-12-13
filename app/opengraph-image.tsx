@@ -22,7 +22,7 @@ export default function Image() {
       >
         <div style={{ fontSize: 64, fontWeight: 700, display: "flex" }}>{SITE.name}</div>
         <div style={{ fontSize: 32, marginTop: 24, opacity: 0.92, display: "flex", maxWidth: 900 }}>
-          Carte des feux de forêt et incendies en France en direct
+          Carte des feux de forêt en France et en Europe en direct
         </div>
       </div>
     ),

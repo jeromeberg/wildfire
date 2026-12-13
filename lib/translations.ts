@@ -35,7 +35,7 @@ export interface Translations {
 
 const EN: Translations = {
   nav: {
-    tagline: "Live wildfires across France",
+    tagline: "Live wildfires across France and Europe",
     openOptions: "Open options",
     closeOptions: "Close options",
     switchToFrench: "Passer en français",
@@ -58,7 +58,7 @@ const EN: Translations = {
   },
   footer: {
     intro:
-      "Live map of wildfires and forest fires across France, built from NASA FIRMS satellite data (VIIRS, MODIS, Landsat).",
+      "Live map of wildfires and forest fires across France and Europe, built from NASA FIRMS satellite data (VIIRS, MODIS, Landsat).",
     madeBy: "Made by",
     dataFrom: "Data from",
   },
@@ -66,7 +66,7 @@ const EN: Translations = {
 
 const FR: Translations = {
   nav: {
-    tagline: "Incendies et feux de forêt en direct en France",
+    tagline: "Incendies et feux de forêt en direct en France et en Europe",
     openOptions: "Ouvrir les options",
     closeOptions: "Fermer les options",
     switchToFrench: "Passer en français",
@@ -89,7 +89,7 @@ const FR: Translations = {
   },
   footer: {
     intro:
-      "Carte en direct des feux de forêt et incendies en France, à partir des données satellite NASA FIRMS (VIIRS, MODIS, Landsat).",
+      "Carte en direct des feux de forêt et incendies en France et en Europe, à partir des données satellite NASA FIRMS (VIIRS, MODIS, Landsat).",
     madeBy: "Développé par",
     dataFrom: "Données",
   },

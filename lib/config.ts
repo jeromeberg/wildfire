@@ -10,12 +10,12 @@ export const SITE = {
   name: "Incendies",
   defaultLocale: "fr" as Locale,
   title: {
-    fr: "Incendies - Carte des feux de forêt et incendies en France en direct",
-    en: "Incendies - Live Wildfire Map of France",
+    fr: "Incendies - Carte des feux de forêt en France et en Europe en direct",
+    en: "Incendies - Live Wildfire Map of France and Europe",
   },
   description: {
-    fr: "Carte en direct des feux de forêt et incendies en France à partir des données satellite NASA FIRMS (VIIRS, MODIS, Landsat).",
-    en: "Live map of wildfires and forest fires across France from NASA FIRMS satellite data (VIIRS, MODIS, Landsat).",
+    fr: "Carte en direct des feux de forêt et incendies en France et en Europe à partir des données satellite NASA FIRMS (VIIRS, MODIS, Landsat).",
+    en: "Live map of wildfires and forest fires across France and Europe from NASA FIRMS satellite data (VIIRS, MODIS, Landsat).",
   },
   keywords: {
     fr: [
@@ -24,17 +24,18 @@ export const SITE = {
       "forêt",
       "fontainebleau feu",
       "feux de forêt France",
+      "feux de forêt Europe",
       "carte des incendies",
       "incendies en direct",
       "feux de forêt en temps réel",
     ],
-    en: ["wildfires France", "forest fires", "wildfire map", "live fire tracker"],
+    en: ["wildfires France", "wildfires Europe", "forest fires", "wildfire map", "live fire tracker"],
   },
 };
 
 export const MAP_DEFAULTS = {
-  center: { lat: 46.6, lon: 2.2 },
-  zoom: 5.5,
+  center: { lat: 49, lon: 7.25 },
+  zoom: 4.5,
   minZoom: 3,
   maxZoom: 18,
   defaultBasemap: "plan" as Basemap,
@@ -137,6 +138,6 @@ export const MARKER_STYLE = {
 export const FIRMS_AREA = {
   baseUrl: "https://firms.modaps.eosdis.nasa.gov/api/area/csv",
   // west,south,east,north
-  // Mainly France
-  franceBoundingBox: "-5.5,41,10,51.5",
+  // Continental Europe, Portugal to Poland (also clips the North African coast)
+  boundingBox: "-10.5,35,25,60",
 };

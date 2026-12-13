@@ -10,7 +10,7 @@ function buildUrl(firmsProduct: string, range: TimeRange): string {
   const apiKey = process.env.FIRMS_API_KEY;
   if (!apiKey) throw new Error("FIRMS_API_KEY is not configured");
   const option = TIME_RANGE_OPTIONS.find((o) => o.id === range) ?? TIME_RANGE_OPTIONS[0];
-  return `${FIRMS_AREA.baseUrl}/${apiKey}/${firmsProduct}/${FIRMS_AREA.franceBoundingBox}/${option.dayRange}`;
+  return `${FIRMS_AREA.baseUrl}/${apiKey}/${firmsProduct}/${FIRMS_AREA.boundingBox}/${option.dayRange}`;
 }
 
 function parseCsv(text: string): Record<string, string>[] {
